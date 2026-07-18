@@ -1,0 +1,12 @@
+# Godot 4+ specific
+.godot/
+*.import
+export.cfg
+export_presets.cfg
+*.tmp
+*.blend1
+*.blend2
+
+# Build
+build/
+export/
